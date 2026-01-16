@@ -1,0 +1,952 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    width: 100%;
+    position: sticky;
+    top: 0px;
+    background: #FFFFFF;
+    box-shadow: 0px 0px 10px rgba(111, 111, 111, 0.267);
+    z-index: 999;
+}
+
+.heading {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 50%;
+    padding-top: 22px;
+}
+
+.logo img {
+    width: 204px;
+}
+
+header>.heading>.btn {
+    width: 50%;
+    display: flex;
+    gap: 10px;
+    justify-content: end;
+    align-items: center;
+}
+
+header>.heading>.btn>button:first-child {
+    width: 166px;
+    height: 40px;
+    border-radius: 8px;
+    padding: 10px 18px;
+    border: 1px solid #27AE60;
+    color: #27AE60;
+    background: #FFFFFF;
+    transition: 1s;
+}
+
+header>.heading>.btn>button:first-child:hover {
+    cursor: pointer;
+    background: #27AE60;
+    color: #FFFFFF;
+
+}
+
+header>.heading>.btn>button:last-child {
+    width: 90px;
+    height: 44px;
+    border-radius: 8px;
+    padding: 10px 18px;
+    border: none;
+    color: #27AE60;
+    background: linear-gradient(#0ACEFE, #2699FB);
+    color: #FFFFFF;
+    transition: 1s;
+}
+
+header>.heading>.btn>button:last-child:hover {
+    cursor: pointer;
+    background: linear-gradient(#2699FB, #0ACEFE);
+    color: #FFFFFF;
+}
+
+section {
+    width: 100%;
+    margin-top: 20px;
+}
+
+section>.main {
+    max-width: 1150px;
+    display: flex;
+    margin: auto;
+}
+
+section>.main>.content {
+    width: 50%;
+}
+
+section>.main>.content>h1 {
+    width: 588px;
+    font-size: 52px;
+    line-height: 68px;
+    padding-right: 60px;
+    font-weight: 700;
+}
+
+.content>h1>span {
+    color: #0ACEFE;
+    background: url(../images/Vector\ 63.png) no-repeat bottom;
+    background-size: contain;
+}
+
+.content p:nth-child(2) {
+    font-size: 22px;
+    line-height: 35px;
+    font-weight: 400;
+    color: #0A2134;
+}
+
+.content p {
+    padding-top: 10px;
+}
+
+.content p:nth-child(3),
+p:nth-child(4),
+p:nth-child(5) {
+    font-size: 22px;
+    line-height: 33px;
+    font-weight: 400;
+    color: #0A2134;
+    display: flex;
+    align-items: center;
+}
+
+.content p img {
+    padding-right: 10px;
+}
+
+.content .enter {
+    display: flex;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.content .enter button:nth-child(1) {
+    padding: 16px 48px;
+    background: linear-gradient(#0ACEFE, #2699FB);
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    border-radius: 8px;
+    border: none;
+    transition: 2s;
+}
+
+.content .enter button:nth-child(1):hover {
+    cursor: pointer;
+    color: #2699FB;
+    background: #D0D5DD;
+}
+
+.content .enter button:nth-child(2) {
+    padding: 16px 28px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 28px;
+    border-radius: 8px;
+    color: #0A2134;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #D0D5DD;
+    transition: 1s;
+}
+
+.content .enter button:nth-child(2):hover {
+    cursor: pointer;
+    color: #FFFFFF;
+    background: black;
+}
+
+.form {
+    width: 50%;
+    background: url(../images/Ellipse\ 92.png) no-repeat right;
+    background-size: contain;
+    padding: 20px;
+}
+
+.form form {
+    max-width: 410px;
+    background: #FFFFFF;
+    padding: 40px;
+    box-shadow: 0px 0px 3px gray;
+    border-radius: 8px;
+    margin-left: 100px;
+}
+
+.form form h6 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #101828;
+}
+
+.form form p {
+    font-weight: 400;
+    line-height: 24px;
+    color: #43505B;
+}
+
+.form form label {
+    font-size: 14px;
+    margin-top: 20px;
+    line-height: 20px;
+    font-weight: 500;
+    color: #0A2134;
+    display: block;
+}
+
+.form form input {
+    width: 100%;
+    padding: 10px 14px;
+    background: #FFFFFF;
+    outline: none;
+    border-radius: 8px;
+    border: 1px solid #D0D5DD;
+}
+
+.select {
+    display: flex;
+    border: 1px solid #D0D5DD;
+    border-radius: 8px;
+    padding: 0px 10px;
+}
+
+.form form .select input,
+select {
+    outline: none;
+    border: none;
+}
+
+.form form button {
+    width: 100%;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #FFFFFF;
+    padding: 10px 18px;
+    background: linear-gradient(#0ACEFE, #2699FB);
+    border-radius: 8px;
+    margin-top: 20px;
+    transition: 1s;
+    border: none;
+}
+
+.form form button:hover {
+    cursor: pointer;
+    background: black;
+    color: wheat;
+}
+
+.component {
+    max-width: 1170px;
+    border: 1px solid #FFFFFF;
+    border-radius: 8px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 0px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    box-shadow: 0px 0px 20px #46464641;
+}
+
+.component .student p:first-child {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #2699FB;
+}
+
+.component .student p:last-child {
+    font-weight: 400;
+    line-height: 24px;
+    color: #43505B;
+}
+
+.second-sec {
+    background-color: #F7FAFF;
+    width: 100%;
+    padding: 50px 0px;
+}
+
+.highlight {
+    max-width: 1170px;
+    margin: auto;
+}
+
+.highlight-heading h4 {
+    color: #0A2134;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+}
+
+.highlight-heading p {
+    color: #0A2134;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 50px;
+}
+
+.card-file {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    width: 370px;
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
+    box-shadow: 0px 0px 5px gray;
+}
+
+.card-img {
+    width: 20%;
+    margin: 10px;
+}
+
+.card-img img {
+    width: 100%;
+}
+
+.card-content h6 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+    color: #0A2134;
+}
+
+.card-content p {
+    font-size: 15px;
+    line-height: 22px;
+    font-weight: 400;
+    color: #43505B;
+}
+
+.high-btn {
+    text-align: center;
+}
+
+.second-sec button {
+    padding: 16px 48px;
+    background: linear-gradient(#0ACEFE, #2699FB);
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    border-radius: 8px;
+    border: none;
+    transition: 2s;
+    margin-top: 40px;
+}
+
+.second-sec button:hover {
+    cursor: pointer;
+    color: #2699FB;
+    background: #D0D5DD;
+}
+
+.digital {
+    max-width: 1170px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.digital-heading {
+    text-align: center;
+}
+
+.digital-heading h3 {
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 100%;
+    color: #0A2134;
+    padding: 20px 0px;
+}
+
+.digital-heading p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: #0A2134;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.boxes .box-com {
+    max-width: 270px;
+    background: #FFFFFF;
+    border-radius: 8px;
+    border: 1px solid #F2F4F7;
+    padding: 30px 20px;
+    margin: 30px 0px;
+}
+
+.box-com .box-img img {
+    background: #FFFFFF;
+    border-radius: 4px;
+    padding: 2px;
+    box-shadow: 0px 0px 3px gray;
+}
+
+.box-com .box-content h6 {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 2%;
+    line-height: 100%;
+    padding: 10px 0px;
+}
+
+.box-content p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+.third {
+    background: #F7FAFF;
+    width: 100%;
+    padding: 60px 0px;
+}
+
+.certified {
+    max-width: 1170px;
+    margin: auto;
+    display: flex;
+}
+
+.certified-box {
+    width: 50%;
+}
+
+.certified-box-head h3 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 100%;
+}
+
+.certified-box-head p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+}
+
+.certified-content {
+    margin: 30px 0px;
+}
+
+.content-box {
+    display: flex;
+    background: #FFFFFF;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0xp 5px gray;
+    align-items: center;
+}
+
+.content-box-img {
+    background: #E9F5FF;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    margin-right: 20px;
+}
+
+.cotent-box-heading h3 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 100%;
+}
+
+.cotent-box-heading h4 {
+    font-size: 16px;
+    padding: 5px 0px;
+    line-height: 24px;
+}
+
+.content-box-btn button {
+    padding: 16px 48px;
+    background: linear-gradient(#0ACEFE, #2699FB);
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    border-radius: 8px;
+    border: none;
+    transition: 2s;
+    margin-top: 40px;
+}
+
+.content-box-btn button:hover {
+    cursor: pointer;
+    color: #2699FB;
+    background: #D0D5DD;
+}
+
+.certified-certificate {
+    width: 50%;
+    background: url(../images/image\ 136\ \(1\).png) no-repeat;
+    margin-left: 20px;
+}
+
+.certified-certificate-img {
+    width: 100%;
+    padding: 20px 0px 0px 25px;
+}
+
+.certified-certificate-img img {
+    padding: 10px;
+    background: #FFFFFF;
+}
+
+.currculium {
+    max-width: 1170px;
+    margin: auto;
+    padding: 30px 0px;
+}
+
+.currculium-head {
+    text-align: center;
+}
+
+.currculium-head h3 {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #0A2134;
+}
+
+.currculium-head p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    color: #0A2134;
+}
+
+.nav {
+    margin: 30px 0px;
+}
+
+.nav ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav ul li {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 100%;
+    color: #43505B;
+}
+
+.nav ul li:first-child {
+    padding: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 100%;
+    color: #0A2134;
+    background-color: #F2F4F7;
+    border-bottom: 3px solid #2699FB;
+}
+
+.nav ul li:last-child {
+    color: #43505b5e;
+}
+
+.menu {
+    display: none;
+}
+
+.currculium-content {
+    border: 1px solid #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0px 0px 5px gray;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.currculium-content P {
+    line-height: 40px;
+    font-size: 22px;
+    font-weight: 400;
+    color: #0A2134;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.currculium-content P img {
+    width: 22px;
+}
+
+.currculium-content-btn button {
+    padding: 16px 48px;
+    background: linear-gradient(#0ACEFE, #2699FB);
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    border-radius: 8px;
+    border: none;
+    transition: 2s;
+    margin-top: 40px;
+}
+
+.currculium-content-btn {
+    text-align: center;
+}
+
+.currculium-content-btn button:hover {
+    cursor: pointer;
+    color: #2699FB;
+    background: #D0D5DD;
+}
+
+.four {
+    background: #F7FAFF;
+    width: 100%;
+    padding: 40px 0px;
+}
+
+.marketing {
+    max-width: 1170px;
+    margin: auto;
+}
+
+.marketing-heading h4 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #0A2134;
+}
+
+.marketing-heading p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 37px;
+    color: #0A2134;
+}
+
+.marketing-box {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 30px 0px;
+}
+
+.marketing-boxes {
+    max-width: 370px;
+    border-radius: 8px;
+    border: 1px solid #F2F4F7;
+    background: #FFFFFF;
+    padding: 30px;
+}
+
+.marketing-box-img img {
+    width: 54px;
+    margin-bottom: 20px;
+}
+
+.marketing-boxes h6 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 100%;
+    color: #0A2134;
+    padding-bottom: 10px;
+}
+
+.marketing-boxes p {
+    font-weight: 400;
+    line-height: 26px;
+    color: #0A2134;
+
+}
+
+.marketing-btn button {
+    padding: 16px 48px;
+    background: linear-gradient(#0ACEFE, #2699FB);
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    border-radius: 8px;
+    border: none;
+    transition: 2s;
+    margin-top: 30px;
+}
+
+.marketing-btn {
+    text-align: center;
+}
+
+.marketing-btn button:hover {
+    cursor: pointer;
+    color: #2699FB;
+    background: #D0D5DD;
+}
+
+
+.student {
+    max-width: 1170px;
+    margin: auto;
+    padding: 30px 0px;
+}
+
+.student-heading {
+    text-align: center;
+}
+
+.student-heading h3 {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #0A2134;
+}
+
+.student-heading p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 37px;
+    color: #0A2134;
+}
+
+.student-data {
+    display: flex;
+    gap: 50px;
+    margin: 30px 0px;
+}
+
+.student-box {
+    background: #FFFFFF;
+    border: 1px solid #F2F4F7;
+    border-radius: 8px;
+    box-shadow: 0px 0px 5px gray;
+    padding: 30px;
+}
+
+.student-bio {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.student-img img {
+    width: 80px;
+    border-radius: 50%;
+}
+
+.student-name h6 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 100%;
+    color: #0A2134;
+}
+
+.student-name p {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 22px;
+    color: #0A2134;
+}
+
+.student-box-para p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    color: #0A2134;
+}
+
+.student-journey {
+    width: 100%;
+    text-align: center;
+    background: linear-gradient(#0ACEFE, #2699FB);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.student-journey h3 {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+
+.student-journey p {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 30px;
+    color: #FFFFFF;
+    padding: 10px 0px;
+}
+
+.student-journey button {
+    padding: 16px 48px;
+    box-shadow: 0px 0px 2px #1018281A;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #0A2134;
+}
+
+.student-journey button:hover {
+    cursor: pointer;
+    color: #FFFFFF;
+    background: black;
+}
+
+.five {
+    background: #F7FAFF;
+    width: 100%;
+    padding: 40px 0px;
+}
+
+.course {
+    max-width: 1170px;
+    margin: auto;
+    text-align: center;
+}
+
+.course-heading h3 {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #0A2134;
+}
+
+.course-heading p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 37px;
+    color: #0A2134;
+}
+
+.course-detail {
+    max-width: 770px;
+    margin: auto;
+    margin-top: 30px;
+    text-align: start;
+}
+
+.course-detail-box {
+    border-radius: 8px;
+    border: 1px solid linear-gradient(#0ACEFE, #2699FB);
+    background-color: #FFFFFF;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.course-detail-box h6 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 100%;
+    color: #0A2134;
+    display: flex;
+    justify-content: space-between;
+}
+
+.course-detail-box .web {
+    color: #2699FB;
+}
+
+.course-detail-box p {
+    font-weight: 400;
+    line-height: 24px;
+    color: #0A2134;
+}
+
+.course-btn button {
+    padding: 16px 48px;
+    background: linear-gradient(#0ACEFE, #2699FB);
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    border-radius: 8px;
+    border: none;
+    transition: 2s;
+    margin-top: 30px;
+}
+
+.course-btn {
+    text-align: center;
+}
+
+.course-btn button:hover {
+    cursor: pointer;
+    color: #2699FB;
+    background: #D0D5DD;
+}
+
+.company {
+    max-width: 1170px;
+    margin: auto;
+    margin: 0px 10px;
+}
+
+.company h4 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 100%;
+    padding: 30px 0px;
+    text-align: center;
+}
+
+.company marquee {
+    padding-bottom: 50px;
+}
+
+.six {
+    width: 100%;
+    background: #0A2540;
+    text-align: center;
+    padding: 50px 0px 30px 0px;
+}
+
+.six p {
+    max-width: 622px;
+    margin: auto;
+    color: #FFFFFF;
+    font-weight: 400;
+    line-height: 24px;
+    padding: 20px 0px;
+}
+
+.six p a {
+    text-decoration: underline;
+    color: #FFFFFF;
+}

@@ -1,0 +1,859 @@
+@media screen and (min-width : 320px) and (max-width: 767px) {
+    .heading {
+        display: block;
+        padding-bottom: 5px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .logo>img {
+        width: 120px;
+    }
+
+    header>.heading>.btn {
+        display: none;
+    }
+
+    section>.main {
+        padding: 20px;
+        flex-direction: column-reverse;
+        margin-top: 20px 0px;
+    }
+
+    section>.main>.content {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    section>.main>.content>h1 {
+        width: 100%;
+        font-size: 30px;
+        line-height: 30px;
+        font-weight: 600;
+    }
+
+    .content p:nth-child(2) {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 20px;
+    }
+
+    .content p:nth-child(3),
+    p:nth-child(4),
+    p:nth-child(5) {
+        font-size: 14px;
+        line-height: 18px;
+        font-weight: 300;
+    }
+    .btn{
+        padding: 10px 20px ;
+        margin: 0px;
+
+    }
+
+    .enter {
+        justify-content: center;
+    }
+
+    .content .enter button:nth-child(1) {
+        padding: 10px 28px;
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 15px;
+    }
+
+    .content .enter button:nth-child(2) {
+        padding: 16px 18px;
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 15px;
+    }
+
+
+
+    .form {
+        width: 100%;
+        background-position: center;
+        padding: 0px;
+    }
+
+    .form form {
+        width: 100%;
+        margin-left: 0px;
+        margin: auto;
+    }
+
+    .form form h6 {
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .form form p {
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 20px;
+    }
+
+    .form form label {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .form form input {
+        padding: 8px 10px;
+    }
+
+    .form form button {
+        width: 100%;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 20px;
+        padding: 8px 10px;
+        margin-top: 10px;
+    }
+
+    .component {
+        flex-wrap: wrap;
+        padding: 20px 0px;
+        margin: 20px;
+    }
+
+    .component .student p:first-child {
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 100%;
+    }
+
+    .component .student p:last-child {
+        font-weight: 300;
+        line-height: 24px;
+    }
+
+    .highlight {
+        margin: 0px 2px;
+    }
+
+    .highlight>.highlight-heading {
+        text-align: center;
+    }
+
+    .highlight-heading h4 {
+        font-weight: 400;
+        font-size: 26px;
+        padding-bottom: 10px;
+    }
+
+    .highlight-heading p {
+        font-weight: 200;
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+    .card-file {
+        margin-top: 30px;
+        justify-content: center;
+    }
+
+    .card {
+        width: 370px;
+        margin: 0px 20px;
+    }
+
+
+    .card-content h6 {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 16px;
+    }
+
+    .card-content p {
+        font-size: 12px;
+        line-height: 20px;
+        font-weight: 300;
+    }
+
+    .second-sec button {
+        padding: 10px 28px;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 18px;
+    }
+
+    .digital {
+        width: 100%;
+        padding: 0px 20px;
+    }
+    .digital-heading h3 {
+    font-weight: 500;
+    font-size: 24px;
+}
+.digital-heading p {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+    .boxes {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .boxes .box-com {
+        margin: 15px 0px 0px 0px;
+    }
+
+    .certified {
+        flex-direction: column;
+    }
+
+    .certified-box {
+        width: 100%;
+    }
+
+    .content-box {
+        width: 70%;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+
+    .certified-box-head {
+        margin-left: 10px;
+    }
+    .certified-box-head h3{
+        font-size: 26px;
+        font-weight: 600;
+    }
+    .certified-box-head p{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 18px;
+    }
+    .content-box-btn button {
+        margin: 20px;
+    padding: 10px 28px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+}
+    .content-box-btn {
+        text-align: center;
+    }
+
+    .certified-certificate {
+        width: 100%;
+        margin-left: 0px;
+    }
+
+    .certified-certificate-img {
+        text-align: center;
+        background: none;
+    }
+
+    .certified-certificate img {
+        width: 80%;
+    }
+
+    .nav ul {
+        display: none;
+    }
+
+    .currculium-content {
+        margin: 0px 20px;
+    }
+    .currculium-head h3{
+        font-size: 24px;
+        font-weight: 500;
+    }
+
+    .currculium-content P {
+        line-height: 25px;
+        font-size: 16px;
+        font-weight: 400;
+        display: flex;
+        align-items: start;
+        gap: 10px;
+    }
+
+    .currculium-content P img {
+        padding-top: 5px;
+    }
+
+    .currculium-head h3 {
+        padding-bottom: 10px;
+    }
+    .currculium-content-btn button {
+        margin: 20px;
+    padding: 10px 28px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+    .menu {
+        display: flex;
+        width: 50%;
+        justify-content: center;
+        margin: auto;
+    }
+
+    .menu button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 4px;
+        background-color: blue;
+        color: black;
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    .menu button:hover {
+        background-color: black;
+        color: white;
+    }
+
+    .four {
+        padding: 20px 0px;
+    }
+
+    .marketing-heading {
+        margin: 0px 10px;
+    }
+
+    .marketing-heading h4 {
+        font-size: 26px;
+        font-weight: 500;
+        padding-bottom: 10px;
+    }
+
+    .marketing-heading p {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 22px;
+    }
+
+    .marketing-box {
+        justify-content: center;
+    }
+
+    .marketing-boxes {
+        margin: 0px 10px;
+
+    }
+
+    .marketing-btn button {
+        margin: 10px;
+          padding: 10px 28px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18px;
+    }
+
+    .student {
+        padding: 0px 20px;
+    }
+
+    .student-heading h3 {
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 100%;
+    }
+
+    .student-heading p {
+        font-size: 16px;
+        font-weight: 200;
+        line-height: 20px;
+        color: #0A2134;
+    }
+
+    .student-data {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .student-box {
+        padding: 10px;
+    }
+
+    .student-box {
+        max-width: 400px;
+    }
+
+    .student-journey {
+        justify-content: center;
+    }
+
+    .student-journey img {
+        width: 100%;
+    }
+
+    .student-journey-text {
+        padding: 20px 0px;
+    }
+
+    .student-journey h3 {
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .student-journey p {
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 18px;
+        padding: 10px 0px;
+    }
+
+    .student-journey button {
+        padding: 10px 18px;
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 16px;
+    }
+
+    .five {
+        padding: 20px 0px;
+    }
+
+    .course {
+        padding: 0px 30px;
+    }
+
+    .course-heading h3 {
+        font-size: 22px;
+        font-weight: 500;
+    }
+
+    .course-heading p {
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 18px;
+    }
+
+    .course-detail {
+        max-width: 100%;
+        margin: auto;
+        margin-top: 30px;
+        text-align: start;
+    }
+
+    .course-detail-box h6 {
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    .course-detail-box p {
+        font-size: 13px;
+        font-weight: 300;
+        line-height: 18px;
+    }
+
+    .course-btn button {
+        padding: 10px 20px;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 18px;
+        margin-top: 10px;
+    }
+
+    .company h4 {
+        font-size: 20px;
+        font-weight: 500;
+        padding: 10px 0px;
+    }
+
+    .company marquee {
+        padding-bottom: 0px;
+    }
+
+    .company marquee img {
+        width: 90%;
+    }
+
+    .six {
+        padding: 10px 10px;
+    }
+
+    .six img {
+        width: 30%;
+    }
+
+    .six p {
+        font-size: 12px;
+        font-weight: 200;
+        line-height: 14px;
+        padding: 10px 0px;
+    }
+
+}
+
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    .heading {
+        padding-right: 10px;
+    }
+
+    section>.main {
+        padding: 20px;
+        margin-top: 20px 0px;
+    }
+
+    section>.main>.content {
+        width: 100%;
+        margin: 20px 20px 0px 0px;
+    }
+
+    section>.main>.content>h1 {
+        width: 100%;
+        font-size: 32px;
+        line-height: 40px;
+        font-weight: 600;
+    }
+
+    .content p:nth-child(2) {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 20px;
+    }
+
+    .content p:nth-child(3),
+    p:nth-child(4),
+    p:nth-child(5) {
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 400;
+    }
+
+    .content .enter button:nth-child(1) {
+        padding: 10px 28px;
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 15px;
+    }
+
+    .content .enter button:nth-child(2) {
+        padding: 16px 18px;
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 15px;
+    }
+
+
+
+    .form {
+        width: 100%;
+        background-position: center;
+        padding: 0px;
+    }
+
+    .form form {
+        width: 100%;
+        margin-left: 0px;
+        margin: auto;
+    }
+
+    .form form h6 {
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .form form p {
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 20px;
+    }
+
+    .form form label {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .form form input {
+        padding: 8px 10px;
+    }
+
+    .form form button {
+        width: 100%;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 20px;
+        padding: 8px 10px;
+        margin-top: 10px;
+    }
+
+    .component {
+        flex-wrap: wrap;
+        padding: 20px 0px;
+        margin: 20px;
+    }
+
+    .component .student p:first-child {
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 100%;
+    }
+
+    .component .student p:last-child {
+        font-weight: 300;
+        line-height: 24px;
+    }
+
+    .highlight {
+        margin: 0px 2px;
+    }
+
+    .highlight>.highlight-heading {
+        text-align: center;
+    }
+
+    .highlight-heading h4 {
+        font-weight: 400;
+        font-size: 26px;
+        padding-bottom: 10px;
+    }
+
+    .highlight-heading p {
+        font-weight: 200;
+        font-size: 12px;
+        line-height: 20px;
+    }
+
+    .card-file {
+        margin-top: 30px;
+        justify-content: center;
+    }
+
+    .card {
+        width: 370px;
+    }
+
+    .card-content h6 {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 16px;
+    }
+
+    .card-content p {
+        font-size: 12px;
+        line-height: 20px;
+        font-weight: 300;
+    }
+
+    .second-sec button {
+        padding: 10px 28px;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 18px;
+    }
+
+    .digital {
+        width: 100%;
+    }
+
+    .boxes {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .boxes .box-com {
+        margin: 15px 0px 0px 0px;
+    }
+
+    .certified {
+        flex-direction: column;
+    }
+
+    .certified-box {
+        width: 100%;
+    }
+
+    .content-box {
+        width: 70%;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+
+    .certified-box-head {
+        margin-left: 10px;
+    }
+
+    .content-box-btn {
+        text-align: center;
+    }
+
+    .certified-certificate {
+        width: 100%;
+        margin-left: 0px;
+    }
+
+    .nav {
+        margin: 20px 20px;
+
+    }
+
+    .certified-certificate-img {
+        text-align: center;
+        background: none;
+    }
+
+    .certified-certificate img {
+        width: 80%;
+    }
+
+    .currculium-content {
+        margin: 0px 5px;
+    }
+
+    .currculium-content P {
+        line-height: 30px;
+        font-size: 18px;
+        font-weight: 400;
+        display: flex;
+        align-items: start;
+        gap: 10px;
+    }
+
+    .currculium-content P img {
+        padding-top: 5px;
+    }
+
+    .currculium-head h3 {
+        padding-bottom: 10px;
+    }
+
+
+    .menu button {
+        padding: 10px 30px;
+        border: none;
+        border-radius: 4px;
+        background-color: blue;
+        color: black;
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    .menu button:hover {
+        background-color: black;
+        color: white;
+    }
+
+    .four {
+        padding: 20px 0px;
+    }
+
+    .marketing-heading {
+        margin: 0px 10px;
+    }
+
+    .marketing-heading h4 {
+        font-size: 26px;
+        font-weight: 500;
+        padding-bottom: 10px;
+    }
+
+    .marketing-heading p {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 22px;
+    }
+
+    .marketing-box {
+        justify-content: center;
+    }
+
+    .marketing-boxes {
+        margin: 0px 10px;
+
+    }
+
+    .marketing-btn button {
+        margin: 10px;
+    }
+
+    .student {
+        padding: 0px 10px;
+    }
+
+    .student-data {
+        flex-wrap: nowrap;
+        justify-content: center;
+    }
+
+    .student-box {
+        max-width: 400px;
+    }
+
+    .student-journey {
+        justify-content: center;
+    }
+
+    .student-journey img {
+        width: 100%;
+    }
+
+    .student-journey-text {
+        padding: 20px 0px;
+    }
+
+    .student-journey h3 {
+        font-size: 24px;
+        font-weight: 600;
+    }
+
+    .student-journey p {
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 20px;
+        padding: 10px 0px;
+    }
+
+    .student-journey button {
+        padding: 10px 28px;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 18px;
+    }
+
+    .five {
+        padding: 20px 0px;
+    }
+
+    .course {
+        padding: 0px 10px;
+    }
+
+    .course-heading h3 {
+        font-size: 28px;
+        font-weight: 500;
+    }
+
+    .course-detail-box h6 {
+        font-size: 17px;
+        font-weight: 400;
+    }
+
+    .course-detail-box p {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 32px;
+    }
+
+    .course-btn button {
+        padding: 15px 38px;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 18px;
+        margin-top: 20px;
+    }
+
+    .company h4 {
+        font-size: 30px;
+        font-weight: 500;
+        padding: 30px 0px;
+    }
+
+
+}
